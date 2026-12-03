@@ -552,7 +552,8 @@
             "2026-11-07",
             "2026-11-14",
             "2026-11-21",
-            "2026-11-28"
+            "2026-11-28",
+            "2026-12-05"
         ],
         "wk inc flu prop ed visits": [
             "2025-11-22",
@@ -590,13 +591,15 @@
             "2026-11-07",
             "2026-11-14",
             "2026-11-21",
-            "2026-11-28"
+            "2026-11-28",
+            "2026-12-05"
         ]
     },
-    "initial_as_of": "2026-11-28",
-    "current_date": "2026-11-28",
+    "initial_as_of": "2026-12-05",
+    "current_date": "2026-12-05",
     "models": [
         "FluSight-ensemble",
+        "AAdeoye-GBQR",
         "ACCIDDA-Chromantis",
         "ACCIDDA-insightcast",
         "BFrimpong-sirs_hol",
@@ -647,6 +650,7 @@
         "MOBS-GLEAM_FLUH",
         "MOBS-GLEAM_NCB_FLUH",
         "MOBS-GLEAM_RL_FLUH",
+        "MTsim-FluCast",
         "Metaculus-cp",
         "MetroCast-ensemble",
         "NAU-FourCAT",
@@ -715,6 +719,7 @@
         "UGA_flucast-INFLAenza": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/UGA_flucast-INFLAenza.yml",
         "SGroup-RandomForest": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/SGroup-RandomForest.yml",
         "OHTJHU-FLUFFHEAD": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/OHTJHU-FLUFFHEAD.yml",
+        "AAdeoye-GBQR": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/AAdeoye-GBQR.yml",
         "ACCIDDA-insightcast": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/ACCIDDA-insightcast.yml",
         "BYFlu-STMGGP": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/BYFlu-STMGGP.yml",
         "UMass-flusion": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/UMass-flusion.yml",
@@ -750,6 +755,7 @@
         "PSI-PROF_MOA": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/PSI-PROF_MOA.yml",
         "NEU_ISI-FluBcast": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/NEU_ISI-FluBcast.yml",
         "Ozgen-GBQR": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/Ozgen-GBQR.yml",
+        "MTsim-FluCast": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/MTsim-FluCast.yml",
         "HallAI-FluTrend": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/HallAI-FluTrend.yml",
         "Xi_lab-GLEAM_AI_hybrid": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/Xi_lab-GLEAM_AI_hybrid.yml",
         "NAU_PyBNF-OracleSIHRS": "https://github.com/cdcepi/FluSight-forecast-hub/blob/main/model-metadata/NAU_PyBNF-OracleSIHRS.yml",
